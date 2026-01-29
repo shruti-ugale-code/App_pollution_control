@@ -1,0 +1,58 @@
+[
+  {
+    "pm": 180,
+    "noise": 85,
+    "location": "Main Road",
+    "ward": "Ward 1",
+    "server_time": "2026-01-29 18:14:04",
+    "timestamp": "2026-01-29T18:14:04.953696"
+  },
+  {
+    "pm": 160,
+    "noise": 75,
+    "location": "Test Location",
+    "ward": "Ward Test",
+    "server_time": "2026-01-29 18:22:01",
+    "timestamp": "2026-01-29T18:22:01.762323"
+  },
+  {
+    "pm": 45,
+    "noise": 55,
+    "location": "City Park",
+    "ward": "Ward 3",
+    "server_time": "2026-01-29 18:30:21",
+    "timestamp": "2026-01-29T18:30:21.658827"
+  },
+  {
+    "pm": 85,
+    "noise": 65,
+    "location": "Residential Area",
+    "ward": "Ward 7",
+    "server_time": "2026-01-29 18:30:23",
+    "timestamp": "2026-01-29T18:30:23.667222"
+  },
+  {
+    "pm": 160,
+    "noise": 82,
+    "location": "Main Road",
+    "ward": "Ward 1",
+    "server_time": "2026-01-29 18:30:25",
+    "timestamp": "2026-01-29T18:30:25.687502"
+  },
+  {
+    "pm": 220,
+    "noise": 95,
+    "location": "Industrial Zone",
+    "ward": "Ward 2",
+    "server_time": "2026-01-29 18:30:27",
+    "timestamp": "2026-01-29T18:30:27.699176"
+  },
+  {
+    "pm": 120,
+    "noise": 70,
+    "location": "School Zone",
+    "ward": "Ward 4",
+    "server_time": "2026-01-29 18:30:29",
+    "timestamp": "2026-01-29T18:30:29.715378"
+  }
+]

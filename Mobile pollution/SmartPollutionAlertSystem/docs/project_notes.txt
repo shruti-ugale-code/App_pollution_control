@@ -1,0 +1,53 @@
+Smart Pollution Alert System - Project Documentation
+===================================================
+
+Project Overview:
+-----------------
+A complete IoT-based pollution monitoring system that uses simulated sensor data
+to demonstrate real-time pollution tracking with alert generation for authorities.
+
+System Architecture:
+-------------------
+1. Data Simulation Layer (Python script)
+2. Backend API Layer (Flask server)
+3. Alert Processing Logic
+4. Mobile Dashboard (Flutter app)
+
+Features Implemented (20% Prototype):
+-------------------------------------
+✅ Real-time pollution data simulation
+✅ RESTful API for data ingestion
+✅ Threshold-based alert system
+✅ Interactive mobile dashboard
+✅ Live data visualization
+✅ Alert status indicators
+✅ Data persistence (JSON logging)
+
+Technology Stack:
+-----------------
+Backend: Python Flask
+Mobile: Flutter/Dart
+Communication: HTTP REST API
+Data Format: JSON
+
+API Endpoints:
+-------------
+POST /uploadData - Receive pollution data
+GET /liveData - Fetch latest pollution readings
+GET /status - Get current alert status
+GET /history - Get historical data
+
+Alert Thresholds:
+-----------------
+PM2.5: >150 μg/m³ = High Air Pollution Alert
+Noise: >80 dB = High Noise Pollution Alert
+
+Next Steps (80% Implementation):
+-------------------------------
+- Integrate real ESP32 sensors
+- Add GPS/location tracking
+- Implement database storage (SQLite/PostgreSQL)
+- Add user authentication
+- Deploy to cloud platform
+- Add push notifications
+- Implement data analytics dashboard
